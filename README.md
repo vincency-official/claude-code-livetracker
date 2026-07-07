@@ -220,3 +220,5 @@ ausführen; alle Tests müssen grün sein. Neue Funktionen möglichst mit Tests 
 ## Lizenz
 
 [MIT](LICENSE) © Michael Kaiser
+
+[Vincency Digital Agency](https://vincency.com)
